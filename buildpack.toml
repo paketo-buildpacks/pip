@@ -14,18 +14,6 @@ api = "0.7"
   pre-package = "./scripts/build.sh --target linux/amd64 --target linux/arm64"
 
   [[metadata.dependencies]]
-    checksum = "sha256:001c8d1d4d35952cc0345538d1d2e4b53f33cfc2cacf27938e3ecb3629451a00"
-    cpe = "cpe:2.3:a:pypa:pip:26.2.2:*:*:*:*:python:*:*"
-    id = "pip"
-    licenses = ["JSON", "MIT", "MIT-advertising", "MIT-feh"]
-    purl = "pkg:generic/pip@26.2.2?checksum=3a8e5c800492787f33a4114ef54444546c340df428974ebba17e0fd47e11af2f&download_url=https://files.pythonhosted.org/packages/fa/e8/0842d757e483e895e670f655084cfe8b8c72580c6769a76b30b2789a0608/pip-26.2.2.tar.gz"
-    source = "https://files.pythonhosted.org/packages/fa/e8/0842d757e483e895e670f655084cfe8b8c72580c6769a76b30b2789a0608/pip-26.2.2.tar.gz"
-    source-checksum = "sha256:3a8e5c800492787f33a4114ef54444546c340df428974ebba17e0fd47e11af2f"
-    stacks = ["*"]
-    uri = "https://artifacts.paketo.io/pip/pip_26.2.2_noarch_001c8d1d.tgz"
-    version = "26.2.2"
-
-  [[metadata.dependencies]]
     checksum = "sha256:448466b9f1d3ba8e2351f4b79ed9a111dff09467e3b9adac009cb2c5e8012d7a"
     cpe = "cpe:2.3:a:pypa:pip:26.3.0:*:*:*:*:python:*:*"
     id = "pip"
@@ -36,6 +24,18 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://artifacts.paketo.io/pip/pip_26.3.0_noarch_448466b9.tgz"
     version = "26.3.0"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:11b4fe66d6b610350955459603000dcfd2f31b0d19556ad05588f5de20cc0c98"
+    cpe = "cpe:2.3:a:pypa:pip:26.3.1:*:*:*:*:python:*:*"
+    id = "pip"
+    licenses = ["JSON", "MIT", "MIT-advertising", "MIT-feh"]
+    purl = "pkg:generic/pip@26.3.1?checksum=ee241985dd691cdaad474d27452e5014a546fb24b174c8b6419f8b77792c6a79&download_url=https://files.pythonhosted.org/packages/a0/8b/08f444d34df3d628402a0ab6ba23de930808fe69f56f4a6cd25aecbf7609/pip-26.3.1.tar.gz"
+    source = "https://files.pythonhosted.org/packages/a0/8b/08f444d34df3d628402a0ab6ba23de930808fe69f56f4a6cd25aecbf7609/pip-26.3.1.tar.gz"
+    source-checksum = "sha256:ee241985dd691cdaad474d27452e5014a546fb24b174c8b6419f8b77792c6a79"
+    stacks = ["*"]
+    uri = "https://artifacts.paketo.io/pip/pip_26.3.1_noarch_11b4fe66.tgz"
+    version = "26.3.1"
 
   [[metadata.dependency-constraints]]
     constraint = "*"
